@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CodexSkinStudio (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "CodexSkinStudio (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
